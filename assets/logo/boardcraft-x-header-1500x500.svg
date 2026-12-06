@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1500" height="500" viewBox="0 0 1500 500">
+  <rect width="1500" height="500" fill="#F5F5F2"/>
+  <image xlink:href="boardcraft-instagram-profile-1080.png" href="boardcraft-instagram-profile-1080.png" x="90" y="0" width="500" height="500"/>
+  <rect x="600" y="170" width="6" height="160" fill="#0066FF"/>
+  <text x="634" y="250" font-family="Onest, 'Noto Sans JP', sans-serif" font-size="96" font-weight="700" fill="#1A1A1E">BoardCraft</text>
+  <text x="634" y="310" font-family="'Noto Sans JP', sans-serif" font-size="40" font-weight="500" fill="#2B2F36">店舗運営から生まれたデザインツール</text>
+</svg>
